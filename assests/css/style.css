@@ -1,0 +1,32 @@
+.pagina-principal {
+    
+}
+
+#menu {
+    position: fixed;
+    height: 100%;
+    left: 0%;
+    background-color: lightgray;
+}
+
+#cabecalho {
+    background-color: aliceblue;
+    margin-left: 260px;
+}
+
+#corpo {
+    margin-left: 265px;
+    
+    
+}
+
+.table, th, td{
+     border: 1px solid black;
+}
+
+#rodape {
+    margin-top: 140px;
+    margin-left: 240px;
+    text-align: center;
+    background-color: papayawhip;
+}
